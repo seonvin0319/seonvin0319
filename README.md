@@ -32,26 +32,16 @@ These projects are joint work with [Soohyun Choi](https://github.com/SChoish).
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td valign="top">
 
 #### PathBridger
-`2026` `Preprint`
+`2026` `AAAI 2027`
 
 Hierarchical offline goal-conditioned RL. It proposes an endpoint, draws an explicit bridge through state space, and decodes that short stretch into actions.
 
+<a href="https://schoish.github.io/PathBridger/"><img src="https://img.shields.io/badge/Project_Page-A5B4FC?style=for-the-badge&logo=githubpages&logoColor=4A3F6B" alt="PathBridger project page" /></a>
 <a href="https://github.com/SChoish/PathBridger"><img src="https://img.shields.io/badge/Code-C4B5FD?style=for-the-badge&logo=github&logoColor=4A3F6B" alt="PathBridger code" /></a>
 <a href="https://arxiv.org/pdf/2608.29061"><img src="https://img.shields.io/badge/arXiv-D8B4FE?style=for-the-badge&logo=arxiv&logoColor=4A3F6B" alt="PathBridger arXiv" /></a>
-
-</td>
-<td width="50%" valign="top">
-
-#### MPI
-`2026` `Preprint`
-
-Multi-step proximal policy improvement. It treats a behavior-anchored actor update as one proximal step, then composes re-centered refinements on a policy manifold.
-
-<a href="https://github.com/SChoish/MPI"><img src="https://img.shields.io/badge/Code-C4B5FD?style=for-the-badge&logo=github&logoColor=4A3F6B" alt="MPI code" /></a>
-<a href="https://arxiv.org/pdf/2609.03842"><img src="https://img.shields.io/badge/arXiv-D8B4FE?style=for-the-badge&logo=arxiv&logoColor=4A3F6B" alt="MPI arXiv" /></a>
 
 </td>
 </tr>
@@ -62,7 +52,7 @@ Multi-step proximal policy improvement. It treats a behavior-anchored actor upda
 - **Skill Learning and Composition:** Investigating how to learn reusable skills from offline trajectories and compose them for long-horizon goal-conditioned tasks.
 - **Latent-Space Bridge Planning:** Exploring learned representations and geometrically structured latent spaces for goal-conditioned bridge generation and short-horizon execution.
 
-**Other directions.** **MART** studies a fixed-budget actor-refinement path that separates critic-facing exposure from deployment reach. **AMO** learns a proximal horizon with coupled conservative and full-horizon policies.
+**Other directions.** **AMO** learns a proximal horizon with coupled conservative and full-horizon policies.
 
 ## Before this
 
