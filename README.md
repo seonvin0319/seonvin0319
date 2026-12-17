@@ -52,8 +52,6 @@ Hierarchical offline goal-conditioned RL. It proposes an endpoint, draws an expl
 - **Skill Learning and Composition:** Investigating how to learn reusable skills from offline trajectories and compose them for long-horizon goal-conditioned tasks.
 - **Latent-Space Bridge Planning:** Exploring learned representations and geometrically structured latent spaces for goal-conditioned bridge generation and short-horizon execution.
 
-**Other directions.** **AMO** learns a proximal horizon with coupled conservative and full-horizon policies.
-
 ## Before this
 
 B.S. in Electronic Engineering, Hanyang University, *Summa Cum Laude*, Early Graduation.
